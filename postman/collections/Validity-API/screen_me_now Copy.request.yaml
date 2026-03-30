@@ -1,0 +1,149 @@
+$kind: http-request
+url: https://validity-ejobapp-uat.herokuapp.com/api/v1/screening/screen_me_now
+method: POST
+headers:
+  Authorization: eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiJ2c3MtdGVzdGluZy1HVXgtMnFyR2tTRUF0eDQ5UDVDRiIsImV4cCI6MTczNjI5NDY2NH0.VoogvCqIVTWD5fBN36_I-Mrln_QmFYNG_7_HkQoMHcc
+body:
+  type: json
+  content: "{\r
+
+    \  \"screening_order\": {\r
+
+    \    \"account_id\": \"1\",\r
+
+    \    \"position_id\": \"24\",\r
+
+    \    \"first_name\": \"Kavita\",\r
+
+    \    \"last_name\": \"Choudhury\",\r
+
+    \    \"middle_name\": \"M.\",\r
+
+    \    \"suffix\": \"Jr.\",\r
+
+    \    \"address1\": \"123 Anystreet\",\r
+
+    \    \"address2\": \"Apt 123\",\r
+
+    \    \"city\": \"MyCity\",\r
+
+    \    \"state_code\": \"CA\",\r
+
+    \    \"zip\": \"90210\",\r
+
+    \    \"county\": \"Douglas\",\r
+
+    \    \"country\": \"US\",\r
+
+    \    \"email\": \"kavitac@clearstar.net\",\r
+
+    \    \"phone\": \"770-777-9098\",\r
+
+    \    \"ssn\": \"111-11-1111\",\r
+
+    \    \"dob\": \"01/01/2000\",\r
+
+    \    \"external_id\": \"EXT1234\",\r
+
+    \    \"invite_applicant_to_compliance\": true,\r
+
+    \    \"service_details\": {\r
+
+    \      \"driving_record\": {\r
+
+    \        \"number\": \"A12345678\",\r
+
+    \        \"state\": \"KS\"\r
+
+    \      },\r
+
+    \      \"dot\": {\r
+
+    \        \"employer\": \"Employer Name\",\r
+
+    \        \"employer_phone\": \"XXX-XXX-XXXX\",\r
+
+    \        \"city\": \"City\",\r
+
+    \        \"state\": \"State\"\r
+
+    \      },\r
+
+    \      \"employment_records\": [\r
+
+    \        {\r
+
+    \          \"employer_name\": \"Company Name\",\r
+
+    \          \"contact_name\": \"Contact Name\",\r
+
+    \          \"city\": \"City\",\r
+
+    \          \"state\": \"State\",\r
+
+    \          \"phone_number\": \"XXX-XXX-XXXX\",\r
+
+    \          \"temporary\": false,\r
+
+    \          \"temporary_agency\": \"Agency Name\",\r
+
+    \          \"name_while_employed\": \"Joe Employee\",\r
+
+    \          \"start_date\": \"01/01/2000\",\r
+
+    \          \"end_date\": \"01/01/2000\",\r
+
+    \          \"job_title\": \"Job Title\",\r
+
+    \          \"reason_for_leaving\": \"Reason\",\r
+
+    \          \"applicant_phone_number\": \"XXX-XXX-XXXX\",\r
+
+    \          \"applicant_email\": \"user@example.com\"\r
+
+    \        }\r
+
+    \      ],\r
+
+    \      \"education_records\": [\r
+
+    \        {\r
+
+    \          \"school_name\": \"School Name\",\r
+
+    \          \"city\": \"City\",\r
+
+    \          \"state\": \"State\",\r
+
+    \          \"phone_number\": \"XXX-XXX-XXXX\",\r
+
+    \          \"fax_number\": \"XXX-XXX-XXXX\",\r
+
+    \          \"name_while_attending\": \"Student Name\",\r
+
+    \          \"start_date\": \"01/01/2000\",\r
+
+    \          \"end_date\": \"01/01/2000\",\r
+
+    \          \"degree\": \"Degree Name\",\r
+
+    \          \"major\": \"Major\",\r
+
+    \          \"ged\": false,\r
+
+    \          \"ged_state\": \"State\",\r
+
+    \          \"applicant_phone_number\": \"XXX-XXX-XXXX\"\r
+
+    \        }\r
+
+    \      ]\r
+
+    \    }\r
+
+    \  }\r
+
+    }"
+auth:
+  type: noauth
+order: 3000

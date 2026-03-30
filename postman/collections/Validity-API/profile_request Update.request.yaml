@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://validity-ejobapp-uat.herokuapp.com/api/v1/profile_requests/update?prof_no=2025052316167056&status=Review
+  Completed&custid=CMKA_02946
+method: POST
+headers:
+  Authorization: eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiJ2c3MtdGVzdGluZy1HVXgtMnFyR2tTRUF0eDQ5UDVDRiIsImV4cCI6MTc0Nzk5ODY1NX0.IguQ30aHFV9kf2ryNGhWVfdVwWhXzfqhKbVbiD7ZdSg
+queryParams:
+  prof_no: "2025052316167056"
+  status: Review Completed
+  custid: CMKA_02946
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+order: 5000

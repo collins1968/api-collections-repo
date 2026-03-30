@@ -1,0 +1,72 @@
+$kind: http-request
+url: http://localhost/Integration/api/iCIMS-Standard
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"jobId\": \"46523\",\r
+
+    \    \"systemId\": \"787131\",\r
+
+    \    \"newStatus\": \"8770\",\r
+
+    \    \"oldStatus\": \"2032\",\r
+
+    \    \"customerId\": \"9680\",\r
+
+    \    \"personId\": \"521752\",\r
+
+    \    \"links\": [\r
+
+    \        {\r
+
+    \            \"rel\": \"applicantWorkflow\",\r
+
+    \            \"title\": \"Applicant Workflow\",\r
+
+    \            \"url\":
+    \"https://api.icims.com/customers/9680/applicantworkflows/787131\"\r
+
+    \        },\r
+
+    \        {\r
+
+    \            \"rel\": \"job\",\r
+
+    \            \"title\": \"Job Profile\",\r
+
+    \            \"url\": \"https://api.icims.com/customers/9680/jobs/46523\"\r
+
+    \        },\r
+
+    \        {\r
+
+    \            \"rel\": \"person\",\r
+
+    \            \"title\": \"Person Profile\",\r
+
+    \            \"url\":
+    \"https://api.icims.com/customers/9680/people/521752\"\r
+
+    \        },\r
+
+    \        {\r
+
+    \            \"rel\": \"user\",\r
+
+    \            \"title\": \"Posting User\",\r
+
+    \            \"url\":
+    \"https://api.icims.com/customers/9680/people/22451\"\r
+
+    \        }\r
+
+    \    ],\r
+
+    \    \"eventType\": \"WorkFlowStatusChangeEvent\",\r
+
+    \    \"userId\": \"22451\"\r
+
+    }"
+order: 1000

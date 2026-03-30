@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://validity-ejobapp-uat.herokuapp.com/api/v1/login
+method: POST
+body:
+  type: json
+  content: '{"api_user":{"uid":"vss-testing-GUx-2qrGkSEAtx49P5CF","password":"Aensn-tsSLpVM-1eptr-SitwV8z-ytjcksxuuVqs"}}'
+order: 1000

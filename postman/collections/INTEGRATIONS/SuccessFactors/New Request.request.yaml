@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost/Integration/api/Sf
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "  {\r
+
+    \  \"GlobalConfigurationID\": \"b90fb95f-f214-4dc7-bbf8-0641bd408671\",\r
+
+    \  \"backgroundCheckRequestId\": 25390,\r
+
+    \  \"JOBAPPLICATIONID\": 1902750,\r
+
+    \  \"ConfigurationID\": \"689e0f3b-8dc1-4d05-9b49-aca3e33b8038\"\r
+
+    }\r\n"
+order: 1000

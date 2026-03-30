@@ -1,0 +1,18 @@
+$kind: http-request
+url: https://integrationcenter-test.clearstar.net/api/Security/token
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"UserName\": \"integrationcenteruser\",\r
+
+    \    \"Password\": \"C1ear$tar\"\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    password: C1ear$tar
+    username: integrationcenteruser
+order: 3000
